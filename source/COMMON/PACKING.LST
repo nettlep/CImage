@@ -1,0 +1,60 @@
+               - The Complete Image, Version 3.14 - Packing List -
+
+                    T H E   C O M P L E T E   I M A G E 
+                   -------------------------------------
+
+                                Version 3.14
+                               --------------
+
+                          P A C K I N G    L I S T
+                         --------------------------
+
+          The complete "The Complete Image" evaluation package should contain
+          the following files.  Please ensure that each file is present.  If
+          any of these files are missing then the package is not complete
+          and is not suitable for distribution to others.  The complete
+          package may be obtained directly from Paul D. Nettle in a sealed
+          envelope.
+
+    File Name                      Purpose of File
+   ------------   ---------------------------------------------------
+   READ.ME        Important last-minute information and installation notes.
+
+   PACKING.LST    This text file.
+
+   CIMAGE.EXE     The Complete Image - Program File
+
+   CIMAGE.DOC     The Complete Image - Documentation
+
+   CIMAGE.BAT     Simple batch file for running CImage
+
+   DOS4GW.EXE     Required for CImage to run in protected mode.
+
+   CIMAGE.FLT     Pre-defined and user definable filters
+
+   DEMO.IPI       Demo image
+
+   CIMAGE.HLP     Online help file for CImage
+
+   AUTOEXEC.IPB   CImage's "AUTOEXEC" startup configuration batch file.
+
+   VENDOR.DOC     Info. and restrictions for vendors, distributors, etc.
+
+   SYSOP.DOC      Information for Bulletin Board System distribution.
+
+   LICENSE.DOC    Important License and Usage Information
+
+   DESCRIBE.DOC   Sample descriptions for catalogs, BBSs, etc.
+
+   WARRANTY.DOC   Important Warranty Information
+
+   REGISTER.DOC   Registration order form.
+
+   HISTORY.DOC    CImage's update/modification history
+
+   FILE_ID.DIZ    Description file for BBSs
+
+
+
+          Packing List                                  The Complete Image 3.14
+

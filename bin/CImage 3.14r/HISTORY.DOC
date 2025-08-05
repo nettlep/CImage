@@ -1,0 +1,72 @@
+
+
+            - The Complete Image, Version 3.14 - Revision History -
+
+
+                    T H E   C O M P L E T E   I M A G E 
+                   -------------------------------------
+
+                                Version 3.14
+                               --------------
+
+                       R E V I S I O N   H I S T O R Y 
+                      ---------------------------------
+
+
+
+Modification Date       Explanation for modification
+-----------------       -----------------------------------------------------
+July 23, 1993           Original Creation  (v3.11).  The reason for v3.11 was
+                        merely so that internal testing could keep track of
+                        the modifications.  Actually, the version should be
+                        version 1.0 for the public, but why bother modifying
+                        all of my files and source?
+
+Dec 10, 1994            Fixed 24-bit modes, and fixed detection for some
+                        VESA drivers.  Used newer compiler tha also produces
+                        faster code.  And finally, when asking for VESAINFO
+                        with no parameters, the help screen would pop in
+                        and cause some pertinent information to scroll past
+                        the top of the screen.  This has been fixed.  Version
+                        number changed to 3.12.
+
+Dec 13, 1994            Added PCX Support.  Fixed minor bug in the VESA mode
+                        display code.  Improved the color-reduction
+                        dramatically by moving to Octree Quantization.  New
+                        version number 3.13.
+
+Jan 19, 1997            Added Resampling.  New version number 3.14.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Revision history                                        The Complete Image 3.13
+

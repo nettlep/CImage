@@ -1,0 +1,25 @@
+# Makefile for Image Processor QUICK (CIMAGE.EXE)
+
+########################
+# Compiler requirments #
+########################
+
+WCC_OPTIONS = /d2 /en /fpi /3r /w4 /zq /zp /s
+#WCC_OPTIONS = /d2 /en /fpi /oilrt /3r /w4 /zq /zp /s
+WLINK_OPTIONS = /l=386
+COMPILE = WCC386P $[* $(WCC_OPTIONS)
+LINK = WLINK @$^*
+
+####################
+# EXE Dependencies #
+####################
+
+SERIAL.EXE   : SERIAL.OBJ SERIAL.LNK
+        $(LINK)
+
+#######################
+# Module Dependencies #
+#######################
+
+SERIAL.OBJ   : SERIAL.C MAKEFILE
+        $(COMPILE)

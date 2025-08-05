@@ -1,0 +1,1 @@
+@WMAKE /F MAKEFILE

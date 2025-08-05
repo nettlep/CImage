@@ -1,0 +1,21 @@
+
+
+
+
+
+Serial numbers are in the format:
+
+xxxx-xxxx-xxxxxx
+|    |    |
+|    |    +-Date the serial number was issued (mmddyy) 
+|    |
+|    +-Product ID (one per customer)
+|
++-Product code
+
+
+
+Product code for CImage is: 2788
+
+
+Serial numbers should be placed on the registration forms...

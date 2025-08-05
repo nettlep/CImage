@@ -1,0 +1,202 @@
+
+
+          - The Complete Image, Version 3.14 - DESCRIBE.DOC -
+
+
+                    T H E   C O M P L E T E   I M A G E 
+                   -------------------------------------
+
+                             Version 3.14
+                            --------------
+
+                    D E S C R I P T I O N    A N D
+                   --------------------------------
+
+                 A U T H O R    I N F O R M A T I O N
+                --------------------------------------
+
+                      Last updated:  Jan, 1997
+
+
+This file includes sample descriptions which you may use to describe
+the The Complete Image package.
+
+Disk Vendors and Distributors please refer to the VENDOR.DOC text
+file.
+
+----------------------------------------------------------------------
+                         Program Information:
+----------------------------------------------------------------------
+
+
+File Name(s) for BBSs:
+----------------------
+
+For consistency and to help users locate the files, please use the
+following file names:
+
+   CIMAGE.ZIP    The Complete Image v3.14
+
+   If the program is compressed using some other file compression
+   method, then please use the name "CIMAGE" with the appropriate
+   extension (PAK, ARC, LZH, ZOO, etc.).
+
+Keywords:
+~~~~~~~~~
+   [CIMAGE IMAGE PROCESSOR PROCESSING COMPLETE IMG TGA GIF IPI BMP PCX VESA]
+
+Category:
+~~~~~~~~~
+   Image Processors, Graphical Utilities, Graphical Productivity Tools,
+   Image Format Conversion, etc.
+
+
+
+
+
+
+
+Description Information                                    Page 1 of 4
+
+
+
+            - The Complete Image, Version 3.14 - DESCRIBE.DOC -
+
+
+Short Description:
+------------------
+
+The Complete Image v3.14 is a revolutionary new concept in image
+processing.  It's batch abilities make it a very powerful tool for
+large animation projects. Command line interface offers much more
+flexibility than most other interfaces.  Features include: 
+read/write/convert TGA, IMG, BMP, GIF, PCX and IPI; complete VESA
+compatibility (up to 1.2 VBE); online help; user defined
+variables/macros, filters (over 100 built in); uses ALL available
+memory, with VMM option; merge R/G/B images into one; gamma
+correction, contrast enhancement; generate terrain maps for ray
+tracers; plasma fractals; photo negatives; image arithmatic;
+"Blue-screen" effects, and so much more.  Requires:  [386DX+/4MB+]
+
+Long Description:
+-----------------
+
+The Complete Image, or "CImage", v3.14 is a revolutionary new concept
+in image processing.  It's batch abilities combined with it's macros
+make it a very powerful tool for large animation projects.  It's
+command line interface offers much more flexibility than most other
+interfaces.
+
+Reads and writes TGA, IMG, BMP, GIF, PCX and IPI (a very simple file
+format for interfacing CImage with other programs).
+
+Works on ALL video cards. VESA compatibility with versions up to 1.2
+VBE.  You have the choice of the built-in 256 color drivers, VESA
+(includes hi-color and true color displays), or BIOS.
+
+The extensive online help is great for beginners and advanced users.  The
+manual even describes how many of these operations work so that the user
+has a better understanding of how that function might perform on an image.
+
+CImage is completely configurable.  There isn't anything you can't configure!
+
+Filters, filters filters... Count them up, and you have over 100
+filters!  The filters are defined in an ASCII text file, so you can
+add your own.
+
+CImage uses ALL available memory by running in protected mode.  If
+you need more memory, you can turn on the Virtual Memory.
+
+What you can do with CImage:
+   
+Very extensive help; load/save/merge (merges red/green/blue images
+into one) the following formats:  TGA, BMP, IMG, IPI, GIF, PCX;
+generate terrain maps for the BOB ray tracer and POV Ray; show images
+using built-in SuperVGA drivers, BIOS or go above 256 colors and
+display 24-bit images with VESA support; DOS-like batch file support
+
+
+Description Information                                    Page 2 of 4
+
+
+
+            - The Complete Image, Version 3.14 - DESCRIBE.DOC -
+
+
+includes logical commands (IF/IFNOT, etc.); environment variables and
+macros help the batch programming; generate negatives, perform image
+arithmatic (add/subtract/mult./div.); brighten and darken; add noise
+to, or filter it out with over 100 built in filters; normalize;
+convert to gray; gamma correct; pixelize; overlay (like chroma-key,
+or, "Blue-Screen" features on TV); binarize and generate plasma
+images, and the list just goes on and on.  Requires:  [386DX+/4MB+]
+
+Registration Information:
+-------------------------
+
+What you get:
+
+   o    The registered version of CImage on disk (your choice
+        of disk format -- 1.2M or 1.4M).
+
+   o    A printed manual.
+
+   o    The next update of CImage -- free of charge (Including
+        printed documentation).
+
+   For complete user registration information please refer to the
+   REGISTER.DOC text file and the CIMAGE.DOC file.
+
+Please feel free to contact me at any time if you have any questions, comments
+or suggestions.  I can be reached by mail at the following address:
+
+   hotwax@sojourn.com
+
+~~~~~~~~~~~~~~~~~~~~~~~~~  Thanks for your interest!  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Description Information                                    Page 4 of 4
+

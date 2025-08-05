@@ -1,0 +1,128 @@
+#圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹
+#
+#                       Makefile for The Complete Image
+#
+#圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹圹
+
+.ERASE
+
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+#
+#                              Conditional Rules
+#
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+
+DEMO = n
+DEBUG = n
+REG = y
+
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+#
+#                               Implicit Rules
+#
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+
+.c.obj:
+        $(COMPILE)
+        @ECHO -----------------------------------------------------------------
+
+.obj.exe:
+        WLINK @CIMAGE.LNK
+!ifeq DEBUG n
+        WSTRIP CIMAGE.EXE
+!endif
+
+HEADERS1 = LATEX.H LATDECL.H LATDEFS.H LATEXTRN.H
+HEADERS2 = LATMACRO.H LATTYPES.H LATINT86.H CIMAGE.H
+HEADERS = $(HEADERS1) $(HEADERS2)
+
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+#
+#                          Options and optomizations
+#
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+
+!ifeq DEMO y
+DEMO_MODE = -dDEMO
+!else
+DEMO_MODE =
+!endif
+
+!ifeq REG y
+REGISTERED = -dREGISTERED
+!else
+REGISTERED =
+!endif
+
+!ifeq DEBUG y
+COPTS = /en /fp3 /5r /w4 /zq /zp /d2 $(DEMO_MODE) $(REGISTERED)
+AOPTS = /Zi /mx /m5
+!else
+COPTS = /en /fp3 /5r /w4 /zq /zp /oneatx /s $(DEMO_MODE) $(REGISTERED)
+AOPTS = /mx /m5
+!endif
+
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+#
+#                              Compile Methods
+#
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+
+COMPILE = WCC386 $[* $(COPTS)
+ASSEMBLE = TASM $(AOPTS) $[*
+
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+#
+#                              EXE Dependencies
+#
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+
+CIMAGE.EXE : ARITH.OBJ
+CIMAGE.EXE : BUFF.OBJ
+CIMAGE.EXE : CIMAGE.OBJ
+CIMAGE.EXE : COLORS.OBJ
+CIMAGE.EXE : CONV.OBJ
+CIMAGE.EXE : FILTER.OBJ
+CIMAGE.EXE : HELP.OBJ
+CIMAGE.EXE : INPUT.OBJ
+CIMAGE.EXE : LOADSAVE.OBJ
+CIMAGE.EXE : MACROS.OBJ
+CIMAGE.EXE : MERGE.OBJ
+CIMAGE.EXE : MISC.OBJ
+CIMAGE.EXE : PLASMA.OBJ
+CIMAGE.EXE : RESAMPLE.OBJ
+CIMAGE.EXE : SHOW.OBJ
+CIMAGE.EXE : TERRAIN.OBJ
+CIMAGE.EXE : VALS.OBJ
+CIMAGE.EXE : VAR.OBJ
+CIMAGE.EXE : VESA.OBJ
+CIMAGE.EXE : VIDEO.OBJ
+CIMAGE.EXE : CIMAGE.LNK
+CIMAGE.EXE : LATEX.LIB
+
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+#
+#                             Module Dependencies
+#
+#北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+
+ARITH.OBJ    : ARITH.C    MAKEFILE $(HEADERS)
+BUFF.OBJ     : BUFF.C     MAKEFILE $(HEADERS)
+CIMAGE.OBJ   : CIMAGE.C   MAKEFILE $(HEADERS)
+COLORS.OBJ   : COLORS.C   MAKEFILE $(HEADERS)
+CONV.OBJ     : CONV.C     MAKEFILE $(HEADERS)
+FILTER.OBJ   : FILTER.C   MAKEFILE $(HEADERS)
+HELP.OBJ     : HELP.C     MAKEFILE $(HEADERS)
+INPUT.OBJ    : INPUT.C    MAKEFILE $(HEADERS)
+LOADSAVE.OBJ : LOADSAVE.C MAKEFILE $(HEADERS)
+MACROS.OBJ   : MACROS.C   MAKEFILE $(HEADERS)
+MERGE.OBJ    : MERGE.C    MAKEFILE $(HEADERS)
+MISC.OBJ     : MISC.C     MAKEFILE $(HEADERS)
+PLASMA.OBJ   : PLASMA.C   MAKEFILE $(HEADERS)
+RESAMPLE.OBJ : RESAMPLE.C MAKEFILE $(HEADERS)
+SHOW.OBJ     : SHOW.C     MAKEFILE $(HEADERS)
+TERRAIN.OBJ  : TERRAIN.C  MAKEFILE $(HEADERS)
+VALS.OBJ     : VALS.C     MAKEFILE $(HEADERS)
+VAR.OBJ      : VAR.C      MAKEFILE $(HEADERS)
+VESA.OBJ     : VESA.C     MAKEFILE $(HEADERS)
+VIDEO.OBJ    : VIDEO.C    MAKEFILE $(HEADERS)

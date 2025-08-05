@@ -1,0 +1,59 @@
+                     TTTTT  OOO  DDDD   OOO 
+                       T   O   O D   D O   O
+                       T   O   O D   D O   O
+                       T   O   O D   D O   O
+                       T   O   O D   D O   O
+                       T   O   O D   D O   O
+                       T    OOO  DDDD   OOO 
+                     -----------------------
+
+--------------------------------------------------------------------------------
+
+FEATURES:
+
+Serialize CImage
+
+--------------------------------------------------------------------------------
+
+FIX/FINISH:
+
+BUG:  
+   MACRO T HELP TOPICS
+   T
+   MACRO T MODE CON:LINES=50
+   T
+   [bad command or file name]
+   MACRO
+   MACRO T
+   MACRO HELP
+   [bombs]
+
+
+--------------------------------------------------------------------------------
+
+FUTURE ENHANCEMENTS:
+
+   Add ERRORLEVEL to internal IP commands where needed.  Then add ERRORLEVEL
+        section to all help commands for explaining the ERRORLEVEL returned...
+        fix the BATCH topic in help file for these changes, and anywhere else
+        that it states the the ERRORLEVEL is only returned from ASK.
+
+   FOR command
+
+   Image Functions
+        Morphing (that's REAL MORPHING, not a fake)
+        Resize (interpolate)
+        Image combination (average of x number of images)
+        Rotate (on 90 degree boundries)
+        Motion Blur
+        De-Blur
+        Convert BW dither to greyscale
+
+   Image Filters
+        Sobel (strength & orientation)
+        Robert's edge (accurate & fast)
+
+   Other file Formats:
+        Targa (versions of the Targa file that are not currently supported)
+        TIFF
+        Other versions of GIF
